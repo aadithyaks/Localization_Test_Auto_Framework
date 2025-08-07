@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="AmexSmokeTestSuite" parallel="tests" thread-count="2" verbose="1">
+    
+    <listeners>
+        <listener class-name="com.automation.listeners.TestListener"/>
+        <listener class-name="com.automation.listeners.RetryListener"/>
+        <listener class-name="com.automation.listeners.ExtentReportListener"/>
+    </listeners>
+
+    <!-- Smoke test for French locale -->
+    <test name="French_Smoke_Tests" parallel="false">
+        <parameter name="locale" value="fr-fr"/>
+        <parameter name="browser" value="chrome"/>
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.automation.tests.HomePageTests"/>
+            <class name="com.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- Smoke test for English US locale -->
+    <test name="English_US_Smoke_Tests" parallel="false">
+        <parameter name="locale" value="en-us"/>
+        <parameter name="browser" value="chrome"/>
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.automation.tests.HomePageTests"/>
+            <class name="com.automation.tests.NavigationTests"/>
+        </classes>
+    </test>
+
+</suite>
