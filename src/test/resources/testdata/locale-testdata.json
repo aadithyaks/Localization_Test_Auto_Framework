@@ -1,0 +1,270 @@
+{
+  "testData": {
+    "en-us": {
+      "locale": "en-us",
+      "searchTerms": {
+        "creditCard": "credit card",
+        "business": "business",
+        "personal": "personal",
+        "rewards": "rewards",
+        "travel": "travel",
+        "cashback": "cash back"
+      },
+      "expectedTexts": {
+        "navigation": ["Cards", "Personal", "Business", "Credit Cards", "Travel", "Rewards"],
+        "pageTitle": ["American Express", "Amex", "Credit Cards"],
+        "buttons": ["Apply Now", "Learn More", "Get Started", "Compare Cards"]
+      },
+      "currency": {
+        "symbol": "$",
+        "code": "USD",
+        "format": "$#,##0.00"
+      },
+      "dateFormat": "MM/dd/yyyy",
+      "phoneFormat": "(###) ###-####"
+    },
+    "fr-fr": {
+      "locale": "fr-fr",
+      "searchTerms": {
+        "creditCard": "carte de crédit",
+        "business": "entreprises",
+        "personal": "particuliers",
+        "rewards": "récompenses",
+        "travel": "voyage",
+        "cashback": "remboursement"
+      },
+      "expectedTexts": {
+        "navigation": ["Cartes", "Particuliers", "Entreprises", "Cartes de Crédit", "Voyage", "Récompenses"],
+        "pageTitle": ["American Express", "Amex", "Cartes de Crédit"],
+        "buttons": ["Demander", "En Savoir Plus", "Commencer", "Comparer les Cartes"]
+      },
+      "currency": {
+        "symbol": "€",
+        "code": "EUR",
+        "format": "#,##0.00 €"
+      },
+      "dateFormat": "dd/MM/yyyy",
+      "phoneFormat": "## ## ## ## ##"
+    },
+    "de-de": {
+      "locale": "de-de",
+      "searchTerms": {
+        "creditCard": "kreditkarte",
+        "business": "geschäftskunden",
+        "personal": "privatkunden",
+        "rewards": "belohnungen",
+        "travel": "reisen",
+        "cashback": "cashback"
+      },
+      "expectedTexts": {
+        "navigation": ["Karten", "Privatkunden", "Geschäftskunden", "Kreditkarten", "Reisen", "Belohnungen"],
+        "pageTitle": ["American Express", "Amex", "Kreditkarten"],
+        "buttons": ["Jetzt Beantragen", "Mehr Erfahren", "Loslegen", "Karten Vergleichen"]
+      },
+      "currency": {
+        "symbol": "€",
+        "code": "EUR",
+        "format": "#,##0.00 €"
+      },
+      "dateFormat": "dd.MM.yyyy",
+      "phoneFormat": "#### ########"
+    },
+    "es-es": {
+      "locale": "es-es",
+      "searchTerms": {
+        "creditCard": "tarjeta de crédito",
+        "business": "empresas",
+        "personal": "personas",
+        "rewards": "recompensas",
+        "travel": "viajes",
+        "cashback": "devolución"
+      },
+      "expectedTexts": {
+        "navigation": ["Tarjetas", "Personas", "Empresas", "Tarjetas de Crédito", "Viajes", "Recompensas"],
+        "pageTitle": ["American Express", "Amex", "Tarjetas de Crédito"],
+        "buttons": ["Solicitar", "Más Información", "Empezar", "Comparar Tarjetas"]
+      },
+      "currency": {
+        "symbol": "€",
+        "code": "EUR",
+        "format": "#,##0.00 €"
+      },
+      "dateFormat": "dd/MM/yyyy",
+      "phoneFormat": "### ### ###"
+    },
+    "it-it": {
+      "locale": "it-it",
+      "searchTerms": {
+        "creditCard": "carta di credito",
+        "business": "aziende",
+        "personal": "personale",
+        "rewards": "premi",
+        "travel": "viaggi",
+        "cashback": "rimborso"
+      },
+      "expectedTexts": {
+        "navigation": ["Carte", "Personale", "Aziende", "Carte di Credito", "Viaggi", "Premi"],
+        "pageTitle": ["American Express", "Amex", "Carte di Credito"],
+        "buttons": ["Richiedi", "Scopri di Più", "Inizia", "Confronta Carte"]
+      },
+      "currency": {
+        "symbol": "€",
+        "code": "EUR",
+        "format": "#,##0.00 €"
+      },
+      "dateFormat": "dd/MM/yyyy",
+      "phoneFormat": "### ### ####"
+    },
+    "en-gb": {
+      "locale": "en-gb",
+      "searchTerms": {
+        "creditCard": "credit card",
+        "business": "business",
+        "personal": "personal",
+        "rewards": "rewards",
+        "travel": "travel",
+        "cashback": "cashback"
+      },
+      "expectedTexts": {
+        "navigation": ["Cards", "Personal", "Business", "Credit Cards", "Travel", "Rewards"],
+        "pageTitle": ["American Express", "Amex", "Credit Cards"],
+        "buttons": ["Apply Now", "Learn More", "Get Started", "Compare Cards"]
+      },
+      "currency": {
+        "symbol": "£",
+        "code": "GBP",
+        "format": "£#,##0.00"
+      },
+      "dateFormat": "dd/MM/yyyy",
+      "phoneFormat": "#### ### ####"
+    },
+    "ja-jp": {
+      "locale": "ja-jp",
+      "searchTerms": {
+        "creditCard": "クレジットカード",
+        "business": "法人",
+        "personal": "個人",
+        "rewards": "リワード",
+        "travel": "トラベル",
+        "cashback": "キャッシュバック"
+      },
+      "expectedTexts": {
+        "navigation": ["カード", "個人", "法人", "クレジットカード", "トラベル", "リワード"],
+        "pageTitle": ["American Express", "Amex", "クレジットカード"],
+        "buttons": ["今すぐ申し込む", "詳細を見る", "開始する", "カードを比較"]
+      },
+      "currency": {
+        "symbol": "¥",
+        "code": "JPY",
+        "format": "¥#,##0"
+      },
+      "dateFormat": "yyyy/MM/dd",
+      "phoneFormat": "###-####-####"
+    },
+    "en-au": {
+      "locale": "en-au",
+      "searchTerms": {
+        "creditCard": "credit card",
+        "business": "business",
+        "personal": "personal",
+        "rewards": "rewards",
+        "travel": "travel",
+        "cashback": "cashback"
+      },
+      "expectedTexts": {
+        "navigation": ["Cards", "Personal", "Business", "Credit Cards", "Travel", "Rewards"],
+        "pageTitle": ["American Express", "Amex", "Credit Cards"],
+        "buttons": ["Apply Now", "Learn More", "Get Started", "Compare Cards"]
+      },
+      "currency": {
+        "symbol": "A$",
+        "code": "AUD",
+        "format": "A$#,##0.00"
+      },
+      "dateFormat": "dd/MM/yyyy",
+      "phoneFormat": "#### ### ###"
+    }
+  },
+  "commonTestData": {
+    "validEmailFormats": [
+      "test@example.com",
+      "user.name@domain.co.uk",
+      "firstname.lastname@company.org"
+    ],
+    "invalidEmailFormats": [
+      "invalid-email",
+      "@domain.com",
+      "user@",
+      "user@domain",
+      "user.domain.com"
+    ],
+    "validPhoneNumbers": {
+      "en-us": ["(555) 123-4567", "555-123-4567", "5551234567"],
+      "fr-fr": ["01 23 45 67 89", "06 12 34 56 78"],
+      "de-de": ["030 12345678", "0172 1234567"],
+      "es-es": ["912 345 678", "600 123 456"],
+      "it-it": ["06 1234 5678", "347 123 4567"],
+      "en-gb": ["020 7123 4567", "07123 456789"],
+      "ja-jp": ["03-1234-5678", "090-1234-5678"],
+      "en-au": ["02 1234 5678", "0412 345 678"]
+    },
+    "testCardNumbers": {
+      "visa": "4111111111111111",
+      "mastercard": "5555555555554444",
+      "amex": "378282246310005",
+      "discover": "6011111111111117"
+    },
+    "testPostalCodes": {
+      "en-us": ["10001", "90210", "60601"],
+      "fr-fr": ["75001", "69001", "13001"],
+      "de-de": ["10115", "80331", "20095"],
+      "es-es": ["28001", "08001", "41001"],
+      "it-it": ["00118", "20121", "40121"],
+      "en-gb": ["SW1A 1AA", "M1 1AA", "B1 1AA"],
+      "ja-jp": ["100-0001", "150-0001", "530-0001"],
+      "en-au": ["2000", "3000", "4000"]
+    }
+  },
+  "pageUrls": {
+    "en-us": {
+      "home": "https://www.americanexpress.com/en-us/",
+      "personal": "https://www.americanexpress.com/en-us/credit-cards/",
+      "business": "https://www.americanexpress.com/en-us/business/"
+    },
+    "fr-fr": {
+      "home": "https://www.americanexpress.com/fr-fr/",
+      "personal": "https://www.americanexpress.com/fr-fr/cartes-de-credit/",
+      "business": "https://www.americanexpress.com/fr-fr/entreprises/"
+    },
+    "de-de": {
+      "home": "https://www.americanexpress.com/de-de/",
+      "personal": "https://www.americanexpress.com/de-de/kreditkarten/",
+      "business": "https://www.americanexpress.com/de-de/geschaeftskunden/"
+    },
+    "es-es": {
+      "home": "https://www.americanexpress.com/es-es/",
+      "personal": "https://www.americanexpress.com/es-es/tarjetas-de-credito/",
+      "business": "https://www.americanexpress.com/es-es/empresas/"
+    },
+    "it-it": {
+      "home": "https://www.americanexpress.com/it-it/",
+      "personal": "https://www.americanexpress.com/it-it/carte-di-credito/",
+      "business": "https://www.americanexpress.com/it-it/aziende/"
+    },
+    "en-gb": {
+      "home": "https://www.americanexpress.com/en-gb/",
+      "personal": "https://www.americanexpress.com/en-gb/credit-cards/",
+      "business": "https://www.americanexpress.com/en-gb/business/"
+    },
+    "ja-jp": {
+      "home": "https://www.americanexpress.com/ja-jp/",
+      "personal": "https://www.americanexpress.com/ja-jp/credit-cards/",
+      "business": "https://www.americanexpress.com/ja-jp/business/"
+    },
+    "en-au": {
+      "home": "https://www.americanexpress.com/en-au/",
+      "personal": "https://www.americanexpress.com/en-au/credit-cards/",
+      "business": "https://www.americanexpress.com/en-au/business/"
+    }
+  }
+}

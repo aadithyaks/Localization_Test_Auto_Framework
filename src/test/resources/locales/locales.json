@@ -1,0 +1,84 @@
+{
+  "locales": [
+    {
+      "code": "en-us",
+      "name": "English (United States)",
+      "language": "en",
+      "country": "US",
+      "currency": "USD",
+      "dateFormat": "MM/dd/yyyy",
+      "url": "https://www.americanexpress.com/en-us/",
+      "timezone": "America/New_York"
+    },
+    {
+      "code": "fr-fr",
+      "name": "Français (France)",
+      "language": "fr",
+      "country": "FR",
+      "currency": "EUR",
+      "dateFormat": "dd/MM/yyyy",
+      "url": "https://www.americanexpress.com/fr-fr/",
+      "timezone": "Europe/Paris"
+    },
+    {
+      "code": "de-de",
+      "name": "Deutsch (Deutschland)",
+      "language": "de",
+      "country": "DE",
+      "currency": "EUR",
+      "dateFormat": "dd.MM.yyyy",
+      "url": "https://www.americanexpress.com/de-de/",
+      "timezone": "Europe/Berlin"
+    },
+    {
+      "code": "es-es",
+      "name": "Español (España)",
+      "language": "es",
+      "country": "ES",
+      "currency": "EUR",
+      "dateFormat": "dd/MM/yyyy",
+      "url": "https://www.americanexpress.com/es-es/",
+      "timezone": "Europe/Madrid"
+    },
+    {
+      "code": "it-it",
+      "name": "Italiano (Italia)",
+      "language": "it",
+      "country": "IT",
+      "currency": "EUR",
+      "dateFormat": "dd/MM/yyyy",
+      "url": "https://www.americanexpress.com/it-it/",
+      "timezone": "Europe/Rome"
+    },
+    {
+      "code": "en-gb",
+      "name": "English (United Kingdom)",
+      "language": "en",
+      "country": "GB",
+      "currency": "GBP",
+      "dateFormat": "dd/MM/yyyy",
+      "url": "https://www.americanexpress.com/en-gb/",
+      "timezone": "Europe/London"
+    },
+    {
+      "code": "ja-jp",
+      "name": "日本語 (日本)",
+      "language": "ja",
+      "country": "JP",
+      "currency": "JPY",
+      "dateFormat": "yyyy/MM/dd",
+      "url": "https://www.americanexpress.com/ja-jp/",
+      "timezone": "Asia/Tokyo"
+    },
+    {
+      "code": "en-au",
+      "name": "English (Australia)",
+      "language": "en",
+      "country": "AU",
+      "currency": "AUD",
+      "dateFormat": "dd/MM/yyyy",
+      "url": "https://www.americanexpress.com/en-au/",
+      "timezone": "Australia/Sydney"
+    }
+  ]
+}
